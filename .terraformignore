@@ -1,0 +1,27 @@
+# Exclude common noise (Terraform already ignores .git/ and most .terraform/)
+.git/
+**/.git/**
+**/.terraform/**
+**/.DS_Store
+**/Thumbs.db
+
+# Python & build caches
+**/__pycache__/**
+**/.pytest_cache/**
+**/.mypy_cache/**
+**/.ruff_cache/**
+**/.venv/**
+**/venv/**
+**/env/**
+
+# Lambda build outputs (exclude if artifacts are provided separately;
+# keep included if remote runs need to read local files)
+lambdas/**/python/**
+lambdas/**/handler.zip
+
+# Allow core IaC files and docs
+!**/*.tf
+!**/*.tfvars
+!**/*.tfvars.json
+!**/.terraform.lock.hcl
+!**/*.md

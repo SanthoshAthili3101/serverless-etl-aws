@@ -1,0 +1,62 @@
+# ---------- Terraform ----------
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# tfvars (usually contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Local-only overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI local config
+.terraformrc
+terraform.rc
+
+# Keep the lock file tracked for reproducible provider versions
+!.terraform.lock.hcl
+
+# ---------- Lambda build artifacts ----------
+lambdas/*/handler.zip
+lambdas/*/python/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.venv*/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+.pylint.d/
+.env
+*.env
+.python-version
+
+# ---------- Editors / OS ----------
+.vscode/
+!.vscode/settings.json.example
+!.vscode/extensions.json
+.idea/
+*.iml
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Logs ----------
+*.log
